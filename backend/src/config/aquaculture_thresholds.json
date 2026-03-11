@@ -1,0 +1,378 @@
+{
+    "fish":  {
+                 "tilapia":  {
+                                 "temperature":  {
+                                                     "min":  25,
+                                                     "max":  32
+                                                 },
+                                 "ph":  {
+                                            "min":  6.5,
+                                            "max":  9.0
+                                        },
+                                 "dissolved_oxygen":  {
+                                                          "min":  4
+                                                      },
+                                 "turbidity":  {
+                                                   "max":  50
+                                               },
+                                 "water_level":  {
+                                                     "min":  80,
+                                                     "max":  200
+                                                 },
+                                 "ammonia":  {
+                                                 "max":  0.05
+                                             },
+                                 "salinity":  {
+                                                  "min":  0,
+                                                  "max":  10
+                                              },
+                                 "nitrate":  {
+                                                 "max":  80
+                                             },
+                                 "orp":  {
+                                             "min":  250,
+                                             "max":  400
+                                         }
+                             },
+                 "rohu":  {
+                              "temperature":  {
+                                                  "min":  24,
+                                                  "max":  30
+                                              },
+                              "ph":  {
+                                         "min":  6.5,
+                                         "max":  8.5
+                                     },
+                              "dissolved_oxygen":  {
+                                                       "min":  5
+                                                   },
+                              "turbidity":  {
+                                                "max":  30
+                                            },
+                              "water_level":  {
+                                                  "min":  80,
+                                                  "max":  200
+                                              },
+                              "ammonia":  {
+                                              "max":  0.05
+                                          },
+                              "salinity":  {
+                                               "min":  0,
+                                               "max":  5
+                                           },
+                              "nitrate":  {
+                                              "max":  50
+                                          },
+                              "orp":  {
+                                          "min":  250,
+                                          "max":  400
+                                      }
+                          },
+                 "catla":  {
+                               "temperature":  {
+                                                   "min":  24,
+                                                   "max":  30
+                                               },
+                               "ph":  {
+                                          "min":  6.5,
+                                          "max":  8.5
+                                      },
+                               "dissolved_oxygen":  {
+                                                        "min":  5
+                                                    },
+                               "turbidity":  {
+                                                 "max":  30
+                                             },
+                               "water_level":  {
+                                                   "min":  80,
+                                                   "max":  200
+                                               },
+                               "ammonia":  {
+                                               "max":  0.05
+                                           },
+                               "salinity":  {
+                                                "min":  0,
+                                                "max":  5
+                                            },
+                               "nitrate":  {
+                                               "max":  50
+                                           },
+                               "orp":  {
+                                           "min":  250,
+                                           "max":  400
+                                       }
+                           },
+                 "pangasius":  {
+                                   "temperature":  {
+                                                       "min":  26,
+                                                       "max":  32
+                                                   },
+                                   "ph":  {
+                                              "min":  6.5,
+                                              "max":  8.5
+                                          },
+                                   "dissolved_oxygen":  {
+                                                            "min":  3
+                                                        },
+                                   "turbidity":  {
+                                                     "max":  60
+                                                 },
+                                   "water_level":  {
+                                                       "min":  80,
+                                                       "max":  200
+                                                   },
+                                   "ammonia":  {
+                                                   "max":  0.05
+                                               },
+                                   "salinity":  {
+                                                    "min":  0,
+                                                    "max":  5
+                                                },
+                                   "nitrate":  {
+                                                   "max":  80
+                                               },
+                                   "orp":  {
+                                               "min":  250,
+                                               "max":  400
+                                           }
+                               },
+                 "murrel":  {
+                                "temperature":  {
+                                                    "min":  26,
+                                                    "max":  32
+                                                },
+                                "ph":  {
+                                           "min":  6.5,
+                                           "max":  8.5
+                                       },
+                                "dissolved_oxygen":  {
+                                                         "min":  3
+                                                     },
+                                "turbidity":  {
+                                                  "max":  50
+                                              },
+                                "water_level":  {
+                                                    "min":  80,
+                                                    "max":  200
+                                                },
+                                "ammonia":  {
+                                                "max":  0.05
+                                            },
+                                "salinity":  {
+                                                 "min":  0,
+                                                 "max":  5
+                                             },
+                                "nitrate":  {
+                                                "max":  80
+                                            },
+                                "orp":  {
+                                            "min":  250,
+                                            "max":  400
+                                        }
+                            },
+                 "common_carp":  {
+                                     "temperature":  {
+                                                         "min":  20,
+                                                         "max":  30
+                                                     },
+                                     "ph":  {
+                                                "min":  6.5,
+                                                "max":  9.0
+                                            },
+                                     "dissolved_oxygen":  {
+                                                              "min":  4
+                                                          },
+                                     "turbidity":  {
+                                                       "max":  40
+                                                   },
+                                     "water_level":  {
+                                                         "min":  80,
+                                                         "max":  200
+                                                     },
+                                     "ammonia":  {
+                                                     "max":  0.05
+                                                 },
+                                     "salinity":  {
+                                                      "min":  0,
+                                                      "max":  5
+                                                  },
+                                     "nitrate":  {
+                                                     "max":  60
+                                                 },
+                                     "orp":  {
+                                                 "min":  250,
+                                                 "max":  400
+                                             }
+                                 },
+                 "grass_carp":  {
+                                    "temperature":  {
+                                                        "min":  20,
+                                                        "max":  30
+                                                    },
+                                    "ph":  {
+                                               "min":  6.5,
+                                               "max":  8.5
+                                           },
+                                    "dissolved_oxygen":  {
+                                                             "min":  5
+                                                         },
+                                    "turbidity":  {
+                                                      "max":  30
+                                                  },
+                                    "water_level":  {
+                                                        "min":  80,
+                                                        "max":  200
+                                                    },
+                                    "ammonia":  {
+                                                    "max":  0.05
+                                                },
+                                    "salinity":  {
+                                                     "min":  0,
+                                                     "max":  5
+                                                 },
+                                    "nitrate":  {
+                                                    "max":  50
+                                                },
+                                    "orp":  {
+                                                "min":  250,
+                                                "max":  400
+                                            }
+                                },
+                 "silver_carp":  {
+                                     "temperature":  {
+                                                         "min":  20,
+                                                         "max":  28
+                                                     },
+                                     "ph":  {
+                                                "min":  6.5,
+                                                "max":  8.5
+                                            },
+                                     "dissolved_oxygen":  {
+                                                              "min":  5
+                                                          },
+                                     "turbidity":  {
+                                                       "max":  30
+                                                   },
+                                     "water_level":  {
+                                                         "min":  80,
+                                                         "max":  200
+                                                     },
+                                     "ammonia":  {
+                                                     "max":  0.05
+                                                 },
+                                     "salinity":  {
+                                                      "min":  0,
+                                                      "max":  5
+                                                  },
+                                     "nitrate":  {
+                                                     "max":  50
+                                                 },
+                                     "orp":  {
+                                                 "min":  250,
+                                                 "max":  400
+                                             }
+                                 },
+                 "barramundi":  {
+                                    "temperature":  {
+                                                        "min":  26,
+                                                        "max":  32
+                                                    },
+                                    "ph":  {
+                                               "min":  7.0,
+                                               "max":  8.5
+                                           },
+                                    "dissolved_oxygen":  {
+                                                             "min":  4
+                                                         },
+                                    "turbidity":  {
+                                                      "max":  40
+                                                  },
+                                    "water_level":  {
+                                                        "min":  80,
+                                                        "max":  200
+                                                    },
+                                    "ammonia":  {
+                                                    "max":  0.03
+                                                },
+                                    "salinity":  {
+                                                     "min":  0,
+                                                     "max":  35
+                                                 },
+                                    "nitrate":  {
+                                                    "max":  80
+                                                },
+                                    "orp":  {
+                                                "min":  250,
+                                                "max":  400
+                                            }
+                                },
+                 "milkfish":  {
+                                  "temperature":  {
+                                                      "min":  26,
+                                                      "max":  32
+                                                  },
+                                  "ph":  {
+                                             "min":  7.0,
+                                             "max":  8.5
+                                         },
+                                  "dissolved_oxygen":  {
+                                                           "min":  4
+                                                       },
+                                  "turbidity":  {
+                                                    "max":  40
+                                                },
+                                  "water_level":  {
+                                                      "min":  80,
+                                                      "max":  200
+                                                  },
+                                  "ammonia":  {
+                                                  "max":  0.03
+                                              },
+                                  "salinity":  {
+                                                   "min":  5,
+                                                   "max":  35
+                                               },
+                                  "nitrate":  {
+                                                  "max":  70
+                                              },
+                                  "orp":  {
+                                              "min":  250,
+                                              "max":  400
+                                          }
+                              },
+                 "rainbow_trout":  {
+                                       "temperature":  {
+                                                           "min":  10,
+                                                           "max":  18
+                                                       },
+                                       "ph":  {
+                                                  "min":  6.5,
+                                                  "max":  8.0
+                                              },
+                                       "dissolved_oxygen":  {
+                                                                "min":  6
+                                                            },
+                                       "turbidity":  {
+                                                         "max":  20
+                                                     },
+                                       "water_level":  {
+                                                           "min":  80,
+                                                           "max":  200
+                                                       },
+                                       "ammonia":  {
+                                                       "max":  0.02
+                                                   },
+                                       "salinity":  {
+                                                        "min":  0,
+                                                        "max":  5
+                                                    },
+                                       "nitrate":  {
+                                                       "max":  40
+                                                   },
+                                       "orp":  {
+                                                   "min":  300,
+                                                   "max":  450
+                                               }
+                                   }
+             }
+}

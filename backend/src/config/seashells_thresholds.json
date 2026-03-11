@@ -1,0 +1,70 @@
+{
+  "seashells": {
+    "oyster": {
+      "temperature": { "min": 20, "max": 28 },
+      "ph": { "min": 7.8, "max": 8.4 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 20 },
+      "water_level": { "min": 80, "max": 200 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 25, "max": 35 },
+      "nitrate": { "max": 30 },
+      "orp": { "min": 320, "max": 450 }
+    },
+    "mussel": {
+      "temperature": { "min": 18, "max": 26 },
+      "ph": { "min": 7.8, "max": 8.4 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 20 },
+      "water_level": { "min": 80, "max": 200 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 25, "max": 35 },
+      "nitrate": { "max": 30 },
+      "orp": { "min": 320, "max": 450 }
+    },
+    "clam": {
+      "temperature": { "min": 18, "max": 26 },
+      "ph": { "min": 7.8, "max": 8.4 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 25 },
+      "water_level": { "min": 80, "max": 200 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 20, "max": 35 },
+      "nitrate": { "max": 30 },
+      "orp": { "min": 320, "max": 450 }
+    },
+    "scallop": {
+      "temperature": { "min": 16, "max": 24 },
+      "ph": { "min": 7.8, "max": 8.4 },
+      "dissolved_oxygen": { "min": 6 },
+      "turbidity": { "max": 20 },
+      "water_level": { "min": 80, "max": 200 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 28, "max": 35 },
+      "nitrate": { "max": 30 },
+      "orp": { "min": 320, "max": 450 }
+    },
+    "cockle": {
+      "temperature": { "min": 18, "max": 28 },
+      "ph": { "min": 7.8, "max": 8.4 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 25 },
+      "water_level": { "min": 80, "max": 200 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 20, "max": 35 },
+      "nitrate": { "max": 30 },
+      "orp": { "min": 320, "max": 450 }
+    },
+    "abalone": {
+      "temperature": { "min": 16, "max": 22 },
+      "ph": { "min": 7.8, "max": 8.3 },
+      "dissolved_oxygen": { "min": 6 },
+      "turbidity": { "max": 15 },
+      "water_level": { "min": 80, "max": 200 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 30, "max": 35 },
+      "nitrate": { "max": 25 },
+      "orp": { "min": 320, "max": 450 }
+    }
+  }
+}

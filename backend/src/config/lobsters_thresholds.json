@@ -1,0 +1,70 @@
+{
+  "lobsters": {
+    "spiny_lobster": {
+      "temperature": { "min": 20, "max": 26 },
+      "ph": { "min": 7.8, "max": 8.4 },
+      "dissolved_oxygen": { "min": 6 },
+      "turbidity": { "max": 20 },
+      "water_level": { "min": 100, "max": 220 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 28, "max": 35 },
+      "nitrate": { "max": 30 },
+      "orp": { "min": 320, "max": 450 }
+    },
+    "rock_lobster": {
+      "temperature": { "min": 18, "max": 25 },
+      "ph": { "min": 7.8, "max": 8.4 },
+      "dissolved_oxygen": { "min": 6 },
+      "turbidity": { "max": 20 },
+      "water_level": { "min": 100, "max": 220 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 28, "max": 35 },
+      "nitrate": { "max": 30 },
+      "orp": { "min": 320, "max": 450 }
+    },
+    "european_lobster": {
+      "temperature": { "min": 15, "max": 22 },
+      "ph": { "min": 7.8, "max": 8.3 },
+      "dissolved_oxygen": { "min": 6 },
+      "turbidity": { "max": 20 },
+      "water_level": { "min": 100, "max": 220 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 30, "max": 35 },
+      "nitrate": { "max": 30 },
+      "orp": { "min": 320, "max": 450 }
+    },
+    "american_lobster": {
+      "temperature": { "min": 12, "max": 20 },
+      "ph": { "min": 7.8, "max": 8.3 },
+      "dissolved_oxygen": { "min": 6 },
+      "turbidity": { "max": 20 },
+      "water_level": { "min": 100, "max": 220 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 30, "max": 35 },
+      "nitrate": { "max": 30 },
+      "orp": { "min": 320, "max": 450 }
+    },
+    "painted_spiny_lobster": {
+      "temperature": { "min": 24, "max": 30 },
+      "ph": { "min": 7.8, "max": 8.4 },
+      "dissolved_oxygen": { "min": 6 },
+      "turbidity": { "max": 25 },
+      "water_level": { "min": 100, "max": 220 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 30, "max": 36 },
+      "nitrate": { "max": 30 },
+      "orp": { "min": 320, "max": 450 }
+    },
+    "slipper_lobster": {
+      "temperature": { "min": 24, "max": 30 },
+      "ph": { "min": 7.8, "max": 8.4 },
+      "dissolved_oxygen": { "min": 6 },
+      "turbidity": { "max": 25 },
+      "water_level": { "min": 100, "max": 220 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 30, "max": 36 },
+      "nitrate": { "max": 30 },
+      "orp": { "min": 320, "max": 450 }
+    }
+  }
+}

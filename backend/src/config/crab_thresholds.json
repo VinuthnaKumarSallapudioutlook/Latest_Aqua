@@ -1,0 +1,114 @@
+{
+  "crab": {
+    "mud_crab": {
+      "temperature": { "min": 26, "max": 31 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 50 },
+      "water_level": { "min": 100, "max": 220 },
+      "ammonia": { "max": 0.04 },
+      "salinity": { "min": 10, "max": 30 },
+      "nitrate": { "max": 60 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "blue_crab": {
+      "temperature": { "min": 22, "max": 30 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 40 },
+      "water_level": { "min": 100, "max": 220 },
+      "ammonia": { "max": 0.04 },
+      "salinity": { "min": 15, "max": 35 },
+      "nitrate": { "max": 60 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "green_crab": {
+      "temperature": { "min": 18, "max": 28 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 45 },
+      "water_level": { "min": 100, "max": 220 },
+      "ammonia": { "max": 0.04 },
+      "salinity": { "min": 15, "max": 35 },
+      "nitrate": { "max": 60 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "mangrove_crab": {
+      "temperature": { "min": 26, "max": 31 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 50 },
+      "water_level": { "min": 100, "max": 220 },
+      "ammonia": { "max": 0.04 },
+      "salinity": { "min": 10, "max": 30 },
+      "nitrate": { "max": 60 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "flower_crab": {
+      "temperature": { "min": 25, "max": 30 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 45 },
+      "water_level": { "min": 100, "max": 220 },
+      "ammonia": { "max": 0.04 },
+      "salinity": { "min": 15, "max": 35 },
+      "nitrate": { "max": 60 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "three_spot_swimming_crab": {
+      "temperature": { "min": 24, "max": 30 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 45 },
+      "water_level": { "min": 100, "max": 220 },
+      "ammonia": { "max": 0.04 },
+      "salinity": { "min": 15, "max": 35 },
+      "nitrate": { "max": 60 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "dungeness_crab": {
+      "temperature": { "min": 10, "max": 18 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 6 },
+      "turbidity": { "max": 35 },
+      "water_level": { "min": 100, "max": 220 },
+      "ammonia": { "max": 0.03 },
+      "salinity": { "min": 20, "max": 35 },
+      "nitrate": { "max": 50 },
+      "orp": { "min": 320, "max": 450 }
+    },
+    "snow_crab": {
+      "temperature": { "min": 2, "max": 10 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 6 },
+      "turbidity": { "max": 30 },
+      "water_level": { "min": 100, "max": 220 },
+      "ammonia": { "max": 0.03 },
+      "salinity": { "min": 25, "max": 35 },
+      "nitrate": { "max": 50 },
+      "orp": { "min": 320, "max": 450 }
+    },
+    "red_king_crab": {
+      "temperature": { "min": 2, "max": 10 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 6 },
+      "turbidity": { "max": 30 },
+      "water_level": { "min": 100, "max": 220 },
+      "ammonia": { "max": 0.03 },
+      "salinity": { "min": 25, "max": 35 },
+      "nitrate": { "max": 50 },
+      "orp": { "min": 320, "max": 450 }
+    },
+    "chinese_mitten_crab": {
+      "temperature": { "min": 18, "max": 28 },
+      "ph": { "min": 7.0, "max": 8.5 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 45 },
+      "water_level": { "min": 100, "max": 220 },
+      "ammonia": { "max": 0.04 },
+      "salinity": { "min": 0, "max": 20 },
+      "nitrate": { "max": 60 },
+      "orp": { "min": 300, "max": 450 }
+    }
+  }
+}

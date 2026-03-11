@@ -1,0 +1,114 @@
+{
+  "prawns": {
+    "vannamei": {
+      "temperature": { "min": 28, "max": 32 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 40 },
+      "water_level": { "min": 100, "max": 200 },
+      "ammonia": { "max": 0.03 },
+      "salinity": { "min": 5, "max": 25 },
+      "nitrate": { "max": 50 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "tiger_prawn": {
+      "temperature": { "min": 27, "max": 31 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 40 },
+      "water_level": { "min": 100, "max": 200 },
+      "ammonia": { "max": 0.03 },
+      "salinity": { "min": 10, "max": 30 },
+      "nitrate": { "max": 50 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "giant_freshwater_prawn": {
+      "temperature": { "min": 26, "max": 31 },
+      "ph": { "min": 7.0, "max": 8.5 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 35 },
+      "water_level": { "min": 100, "max": 200 },
+      "ammonia": { "max": 0.03 },
+      "salinity": { "min": 0, "max": 10 },
+      "nitrate": { "max": 60 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "banana_prawn": {
+      "temperature": { "min": 27, "max": 31 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 40 },
+      "water_level": { "min": 100, "max": 200 },
+      "ammonia": { "max": 0.03 },
+      "salinity": { "min": 10, "max": 30 },
+      "nitrate": { "max": 50 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "white_shrimp": {
+      "temperature": { "min": 27, "max": 32 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 40 },
+      "water_level": { "min": 100, "max": 200 },
+      "ammonia": { "max": 0.03 },
+      "salinity": { "min": 5, "max": 25 },
+      "nitrate": { "max": 50 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "indian_white_prawn": {
+      "temperature": { "min": 27, "max": 31 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 40 },
+      "water_level": { "min": 100, "max": 200 },
+      "ammonia": { "max": 0.03 },
+      "salinity": { "min": 10, "max": 30 },
+      "nitrate": { "max": 50 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "kuruma_prawn": {
+      "temperature": { "min": 24, "max": 30 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 35 },
+      "water_level": { "min": 100, "max": 200 },
+      "ammonia": { "max": 0.03 },
+      "salinity": { "min": 15, "max": 35 },
+      "nitrate": { "max": 50 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "endeavour_shrimp": {
+      "temperature": { "min": 26, "max": 30 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 40 },
+      "water_level": { "min": 100, "max": 200 },
+      "ammonia": { "max": 0.03 },
+      "salinity": { "min": 15, "max": 35 },
+      "nitrate": { "max": 50 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "greasy_back_shrimp": {
+      "temperature": { "min": 26, "max": 30 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 35 },
+      "water_level": { "min": 100, "max": 200 },
+      "ammonia": { "max": 0.03 },
+      "salinity": { "min": 10, "max": 30 },
+      "nitrate": { "max": 50 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "blue_shrimp": {
+      "temperature": { "min": 26, "max": 31 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 5 },
+      "turbidity": { "max": 35 },
+      "water_level": { "min": 100, "max": 200 },
+      "ammonia": { "max": 0.03 },
+      "salinity": { "min": 5, "max": 20 },
+      "nitrate": { "max": 50 },
+      "orp": { "min": 300, "max": 450 }
+    }
+  }
+}

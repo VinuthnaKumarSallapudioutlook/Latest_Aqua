@@ -1,0 +1,70 @@
+{
+  "seaweed": {
+    "kelp": {
+      "temperature": { "min": 18, "max": 26 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 4 },
+      "turbidity": { "max": 25 },
+      "water_level": { "min": 70, "max": 200 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 25, "max": 35 },
+      "nitrate": { "max": 40 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "gracilaria": {
+      "temperature": { "min": 20, "max": 30 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 4 },
+      "turbidity": { "max": 25 },
+      "water_level": { "min": 70, "max": 200 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 20, "max": 35 },
+      "nitrate": { "max": 40 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "nori": {
+      "temperature": { "min": 15, "max": 22 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 4 },
+      "turbidity": { "max": 20 },
+      "water_level": { "min": 70, "max": 200 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 25, "max": 35 },
+      "nitrate": { "max": 40 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "sea_lettuce": {
+      "temperature": { "min": 18, "max": 28 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 4 },
+      "turbidity": { "max": 25 },
+      "water_level": { "min": 70, "max": 200 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 20, "max": 35 },
+      "nitrate": { "max": 40 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "wakame": {
+      "temperature": { "min": 16, "max": 24 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 4 },
+      "turbidity": { "max": 20 },
+      "water_level": { "min": 70, "max": 200 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 25, "max": 35 },
+      "nitrate": { "max": 40 },
+      "orp": { "min": 300, "max": 450 }
+    },
+    "irish_moss": {
+      "temperature": { "min": 18, "max": 26 },
+      "ph": { "min": 7.5, "max": 8.5 },
+      "dissolved_oxygen": { "min": 4 },
+      "turbidity": { "max": 25 },
+      "water_level": { "min": 70, "max": 200 },
+      "ammonia": { "max": 0.02 },
+      "salinity": { "min": 20, "max": 35 },
+      "nitrate": { "max": 40 },
+      "orp": { "min": 300, "max": 450 }
+    }
+  }
+}
