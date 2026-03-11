@@ -24,6 +24,244 @@ SENDER_PASSWORD = os.getenv("SENDER_PASSWORD", "")
 class NotificationService:
     """Service to send SMS and Email notifications for alerts"""
 
+    _SENSOR_GUIDANCE: Dict[str, Dict[str, Dict[str, List[str]]]] = {
+        "temperature": {
+            "high": {
+                "precautions": [
+                    "Increase monitoring frequency (temperature + dissolved oxygen).",
+                    "Reduce/stop feeding until conditions stabilize.",
+                    "Watch for fish gasping, lethargy, or abnormal behavior.",
+                ],
+                "overcome": [
+                    "Increase aeration (paddle wheel/air stones) to prevent oxygen crash.",
+                    "Provide shade (shade net/plant cover) and reduce direct sunlight exposure.",
+                    "Do partial water exchange with cooler water (avoid sudden temperature shock).",
+                ],
+            },
+            "low": {
+                "precautions": [
+                    "Avoid sudden water exchange that can further drop temperature.",
+                    "Monitor fish activity and feeding response closely.",
+                ],
+                "overcome": [
+                    "Use pond covers/windbreaks to reduce heat loss.",
+                    "If available, use heaters or warm-water mixing gradually.",
+                    "Feed lightly (only if fish are actively feeding).",
+                ],
+            },
+        },
+        "ph": {
+            "high": {
+                "precautions": [
+                    "Stop adding lime/alkaline products.",
+                    "Measure alkalinity and ammonia (toxicity increases at higher pH).",
+                ],
+                "overcome": [
+                    "Do partial water exchange to dilute alkalinity.",
+                    "Increase aeration to stabilize pH swings (especially if algae bloom).",
+                    "If trained, use pH reducers/buffers slowly and in small doses.",
+                ],
+            },
+            "low": {
+                "precautions": [
+                    "Avoid overfeeding; reduce organic load.",
+                    "Check for acid runoff/rainwater dilution and confirm sensor calibration.",
+                ],
+                "overcome": [
+                    "Apply agricultural lime/dolomite gradually (do not spike pH).",
+                    "Increase aeration to improve CO₂ stripping.",
+                    "Partial water exchange if water is heavily acidic/contaminated.",
+                ],
+            },
+        },
+        "dissolved_oxygen": {
+            "low": {
+                "precautions": [
+                    "Treat as urgent: low DO can cause rapid mortality.",
+                    "Stop feeding immediately.",
+                    "Remove dead fish and reduce organic waste.",
+                ],
+                "overcome": [
+                    "Turn on maximum aeration immediately (paddle wheel/blower).",
+                    "Do partial water exchange if aeration alone is not enough.",
+                    "Reduce stocking density / increase aeration capacity long-term.",
+                ],
+            },
+            "high": {
+                "precautions": [
+                    "Verify sensor calibration (very high DO readings can be probe error).",
+                    "Observe for signs of gas bubble disease in extreme cases.",
+                ],
+                "overcome": [
+                    "Reduce excessive aeration if DO is truly supersaturated.",
+                    "Create gentle surface agitation and allow levels to normalize.",
+                ],
+            },
+        },
+        "turbidity": {
+            "high": {
+                "precautions": [
+                    "Avoid disturbing pond bottom (netting/rapid water movement).",
+                    "Monitor gills/respiration; turbidity can stress fish and reduce feeding.",
+                ],
+                "overcome": [
+                    "Use settling/filtration where possible; allow suspended solids to settle.",
+                    "Reduce feeding and remove excess organic waste.",
+                    "Partial water exchange and improve inlet filtration.",
+                ],
+            }
+        },
+        "water_level": {
+            "high": {
+                "precautions": [
+                    "Inspect bunds/embankments and overflow paths for erosion/leaks.",
+                    "Prevent escapes and protect electrical aeration equipment.",
+                ],
+                "overcome": [
+                    "Drain excess water gradually using spillways/outlets.",
+                    "Improve drainage and clear blockages in outlets.",
+                ],
+            },
+            "low": {
+                "precautions": [
+                    "Monitor temperature and dissolved oxygen (shallow water heats faster).",
+                    "Watch fish concentration at low spots/inlets.",
+                ],
+                "overcome": [
+                    "Add water gradually and check for leaks or pump issues.",
+                    "Reduce evaporation impact with shade/windbreaks when feasible.",
+                ],
+            },
+        },
+        "ammonia": {
+            "high": {
+                "precautions": [
+                    "Stop/reduce feeding immediately.",
+                    "Check pH (ammonia toxicity increases as pH rises).",
+                    "Increase monitoring for fish stress at surface.",
+                ],
+                "overcome": [
+                    "Increase aeration to support nitrifying bacteria and reduce stress.",
+                    "Partial water exchange to dilute ammonia.",
+                    "Improve biofiltration; consider zeolite/probiotics where appropriate.",
+                ],
+            }
+        },
+        "salinity": {
+            "high": {
+                "precautions": [
+                    "Check for evaporation concentration or salt dosing mistakes.",
+                    "Avoid sudden dilution that can shock fish.",
+                ],
+                "overcome": [
+                    "Add freshwater gradually / partial water exchange to reduce salinity.",
+                    "Fix leaks or cover to reduce evaporation where feasible.",
+                ],
+            },
+            "low": {
+                "precautions": [
+                    "Confirm if low salinity is expected for the species.",
+                    "Avoid rapid salinity changes.",
+                ],
+                "overcome": [
+                    "Add salt/brackish water gradually to reach target range.",
+                    "Reduce freshwater inflow dilution (rain/runoff management).",
+                ],
+            },
+        },
+        "nitrate": {
+            "high": {
+                "precautions": [
+                    "Reduce feeding and check overall filtration performance.",
+                    "Monitor for long-term stress signs (slow growth, poor appetite).",
+                ],
+                "overcome": [
+                    "Partial water changes to bring nitrate down.",
+                    "Improve biofiltration / add plants or denitrification media if applicable.",
+                    "Reduce stocking density and organic loading long-term.",
+                ],
+            }
+        },
+        "orp": {
+            "low": {
+                "precautions": [
+                    "Low ORP often indicates high organic load; watch for disease risk.",
+                    "Check if aeration and filtration are running properly.",
+                ],
+                "overcome": [
+                    "Increase aeration and remove organic waste (sludge/uneaten feed).",
+                    "Clean filters and do partial water exchange.",
+                ],
+            },
+            "high": {
+                "precautions": [
+                    "Very high ORP can indicate oxidizer overdose (ozone/chlorine).",
+                    "Observe fish for irritation and unusual behavior.",
+                ],
+                "overcome": [
+                    "Stop any oxidizer dosing immediately and do partial water exchange.",
+                    "Use activated carbon / dechlorination methods if relevant.",
+                ],
+            },
+        },
+    }
+
+    @staticmethod
+    def _normalize_sensor_key(sensor_name: str) -> str:
+        return (sensor_name or "").strip().lower().replace(" ", "_")
+
+    @staticmethod
+    def _humanize_sensor(sensor_key: str) -> str:
+        return (sensor_key or "").replace("_", " ").strip().title() or "Sensor"
+
+    @staticmethod
+    def _direction(current_value: float, threshold_value: float) -> str:
+        return "high" if current_value > threshold_value else "low"
+
+    @staticmethod
+    def _build_guidance_html(sensor_name: str, current_value: float, threshold_value: float) -> str:
+        sensor_key = NotificationService._normalize_sensor_key(sensor_name)
+        direction = NotificationService._direction(current_value, threshold_value)
+
+        guidance = NotificationService._SENSOR_GUIDANCE.get(sensor_key, {}).get(direction)
+        if not guidance:
+            return f"""
+            <div style="background-color: #eef5ff; padding: 15px; border-radius: 5px; margin-bottom: 20px; border-left: 4px solid #007bff;">
+                <h3 style="margin-top: 0;">Precautions & How to Fix</h3>
+                <p style="margin: 0;">
+                    Please verify the {NotificationService._humanize_sensor(sensor_key)} reading and take corrective action as per your SOP.
+                </p>
+            </div>
+            """
+
+        precautions = "".join(f"<li>{item}</li>" for item in guidance.get("precautions", []))
+        overcome_title = "How to bring it down" if direction == "high" else "How to raise it"
+        overcome = "".join(f"<li>{item}</li>" for item in guidance.get("overcome", []))
+        status_label = "HIGH" if direction == "high" else "LOW"
+        compare_label = "&gt;" if direction == "high" else "&lt;"
+
+        return f"""
+        <div style="background-color: #eef5ff; padding: 15px; border-radius: 5px; margin-bottom: 20px; border-left: 4px solid #007bff;">
+            <h3 style="margin-top: 0;">Precautions & How to Fix</h3>
+            <p style="margin-top: 0;">
+                <strong>Status:</strong> {NotificationService._humanize_sensor(sensor_key)} is <strong>{status_label}</strong>
+                ({current_value} {compare_label} {threshold_value})
+            </p>
+            <table style="width: 100%; border-collapse: collapse;">
+                <tr>
+                    <td style="vertical-align: top; width: 50%; padding-right: 10px;">
+                        <strong>Precautions to take</strong>
+                        <ul style="margin: 8px 0 0 18px;">{precautions}</ul>
+                    </td>
+                    <td style="vertical-align: top; width: 50%; padding-left: 10px;">
+                        <strong>{overcome_title}</strong>
+                        <ul style="margin: 8px 0 0 18px;">{overcome}</ul>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        """
+
     @staticmethod
     def format_phone_number(phone: str) -> str:
         """
@@ -260,6 +498,7 @@ class NotificationService:
 
         # Format HTML email for admin
         email_subject = f"🚨 {severity.upper()} ALERT: {sensor_name} Threshold Breach - {device_name}"
+        guidance_html = NotificationService._build_guidance_html(sensor_name, current_value, threshold_value)
         email_body = f"""
         <html>
             <body style="font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
@@ -306,6 +545,8 @@ class NotificationService:
                         </tr>
                     </table>
                 </div>
+
+                {guidance_html}
 
                 <div style="background-color: #fff3cd; padding: 15px; border-radius: 5px; margin-bottom: 20px; border-left: 4px solid #ffc107;">
                     <strong>Action Required:</strong> Please check the device immediately and take corrective action if necessary.
@@ -417,6 +658,7 @@ class NotificationService:
 
         # Create batch email
         alert_rows = ""
+        guidance_blocks = ""
         max_severity = "info"
         severity_colors = {"critical": "#dc3545", "warning": "#ffc107", "info": "#17a2b8"}
         
@@ -441,6 +683,15 @@ class NotificationService:
                 </td>
             </tr>
             """
+
+            try:
+                guidance_blocks += NotificationService._build_guidance_html(
+                    alert.get("sensor", ""),
+                    float(alert.get("value")),
+                    float(alert.get("threshold")),
+                )
+            except Exception:
+                pass
 
         bg_color = '#d4edda' if max_severity == 'warning' else '#f8d7da'
         text_color = '#155724' if max_severity == 'warning' else '#721c24'
@@ -494,6 +745,8 @@ class NotificationService:
                         </tbody>
                     </table>
                 </div>
+
+                {guidance_blocks}
 
                 <div style="background-color: #fff3cd; padding: 15px; border-radius: 5px; margin-bottom: 20px; border-left: 4px solid #ffc107;">
                     <strong>⚠️ Action Required:</strong> Multiple parameters are out of threshold. Please check the device immediately and take corrective action.
